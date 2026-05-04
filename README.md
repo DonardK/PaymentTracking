@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arketimet e Banesave (PWA)
 
-## Getting Started
+Next.js + Supabase PWA për ndjekjen e pagesave të apartamenteve.
 
-First, run the development server:
+## Konfigurimi
+
+1. Krijoni projekt në Supabase dhe ekzekutoni SQL nga [`supabase/migrations/20250504000000_init.sql`](supabase/migrations/20250504000000_init.sql).
+2. Në Authentication, krijoni një përdorues (email/fjalëkalim) për motrën tuaj.
+3. Kopjoni `.env.local.example` → `.env.local` dhe plotësoni URL + çelësin anon.
+
+## Import nga Excel
+
+```bash
+# provë (nuk shkruan në bazë)
+npx tsx scripts/migrate-excel.ts --dry-run
+
+# përdorni service role key në .env.local, pastaj:
+npx tsx scripts/migrate-excel.ts --wipe --file="Arketimet Prizren.xlsx"
+```
+
+`--wipe` fshin të gjitha `contracts`, `payments`, `installments` (projektet mbeten). Hiqeni nëse dëshironi vetëm shtim.
+
+## Zhvillimi / Build
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build përdor `--webpack` sepse `@ducanh2912/next-pwa` shton konfigurim webpack; në Vercel përdorni të njëjtin `npm run build`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## PWA në iOS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Hapni sajtin në Safari → Share → **Add to Home Screen**.
+- Ikona: `/icons/icon-192.png`, `manifest.json` në `public/`.

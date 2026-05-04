@@ -12,7 +12,17 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // next-pwa / Workbox generated bundles
+    "public/sw.js",
+    "public/workbox-*.js",
   ]),
+  {
+    files: ["components/add-record-forms.tsx"],
+    rules: {
+      // react-hook-form watch() is intentionally used with controlled Selects
+      "react-hooks/incompatible-library": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;
