@@ -82,12 +82,21 @@ export default async function ContractDashboardPage({
   return (
     <div className="flex flex-col gap-6 pb-4">
       <div>
-        <Link
-          href={`/projektet/${contract.project_id}`}
-          className="text-primary text-sm font-medium hover:underline"
-        >
-          ← {projectName ?? "Projekti"}
-        </Link>
+        <div className="flex items-center gap-3">
+          <Link
+            href="/klientet"
+            className="text-primary text-sm font-medium hover:underline"
+          >
+            ← Klientet
+          </Link>
+          <span className="text-muted-foreground text-sm">·</span>
+          <Link
+            href={`/projektet/${contract.project_id}`}
+            className="text-muted-foreground text-sm hover:underline"
+          >
+            {projectName ?? "Projekti"}
+          </Link>
+        </div>
         <h1 className="mt-2 text-2xl font-semibold tracking-tight">{contract.client_name}</h1>
         {contract.contract_number && (
           <p className="text-muted-foreground mt-1 text-sm">{contract.contract_number}</p>

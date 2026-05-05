@@ -24,7 +24,7 @@ export default function LoginPage() {
       toast.error("Hyrja dështoi", { description: error.message });
       return;
     }
-    router.push("/projektet");
+    router.push("/statistika");
     router.refresh();
   }
 

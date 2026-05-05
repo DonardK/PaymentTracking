@@ -40,7 +40,7 @@ export async function middleware(request: NextRequest) {
 
   if (user && pathname.startsWith("/login")) {
     const url = request.nextUrl.clone();
-    url.pathname = "/projektet";
+    url.pathname = "/statistika";
     return NextResponse.redirect(url);
   }
 
