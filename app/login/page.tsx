@@ -29,10 +29,16 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="mx-auto flex min-h-full w-full max-w-sm flex-1 flex-col justify-center px-6 py-12">
+    <div className="relative mx-auto flex min-h-full w-full max-w-sm flex-1 flex-col justify-center px-6 py-12">
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-2 bg-primary"
+        aria-hidden
+      />
       <div className="mb-8 space-y-2 text-center">
-        <h1 className="text-2xl font-semibold tracking-tight">Arketimet e Banesave</h1>
-        <p className="text-sm text-muted-foreground">Hyni me email dhe fjalëkalim</p>
+        <h1 className="text-2xl font-bold tracking-tight text-[color:var(--brand-dark-green)]">
+          Arketimet e Banesave
+        </h1>
+        <p className="text-sm text-[color:var(--brand-dark-green)]/75">Hyni me email dhe fjalëkalim</p>
       </div>
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
         <div className="space-y-2">

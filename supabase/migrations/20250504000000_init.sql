@@ -55,13 +55,11 @@ create table public.installments (
 create index installments_contract_id_idx on public.installments (contract_id);
 create index installments_status_idx on public.installments (status);
 
--- Seed projects (names trimmed as in app)
+-- Seed projects (names trimmed as in app — TARA + TIANI only)
 insert into public.projects (name)
 values
   ('TARA RESIDENCE'),
-  ('TIANI RESIDENCE'),
-  ('BANESAT TARA'),
-  ('BANESAT TIANI')
+  ('TIANI RESIDENCE')
 on conflict (name) do nothing;
 
 -- RLS

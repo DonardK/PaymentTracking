@@ -24,8 +24,8 @@ function NavLink({
     <Link
       href={href}
       className={cn(
-        "flex flex-1 flex-col items-center justify-center gap-0.5 text-xs font-medium",
-        active ? "text-primary" : "text-muted-foreground",
+        "flex flex-1 flex-col items-center justify-center gap-0.5 text-xs font-semibold transition-colors",
+        active ? "text-[var(--nav-active)]" : "text-white/80",
       )}
     >
       <Icon className="size-6" aria-hidden />
@@ -67,7 +67,8 @@ export function AppChrome({ children }: { children: React.ReactNode }) {
               type="button"
               size="icon"
               className={cn(
-                "fixed z-50 flex size-16 items-center justify-center rounded-full shadow-xl",
+                "fixed z-50 flex size-16 items-center justify-center rounded-full border-4 border-[var(--fab-ring)] shadow-xl",
+                "bg-primary text-primary-foreground",
                 "bottom-[calc(4.75rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2",
               )}
               aria-label="Shto regjistrim të ri"
@@ -85,7 +86,7 @@ export function AppChrome({ children }: { children: React.ReactNode }) {
       </Sheet>
 
       <nav
-        className="fixed bottom-0 left-0 right-0 z-40 flex h-16 items-stretch border-t bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur supports-[backdrop-filter]:bg-background/80"
+        className="fixed bottom-0 left-0 right-0 z-40 flex h-16 items-stretch border-t border-white/10 bg-[var(--nav-bg)] text-[var(--nav-fg)] pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_24px_oklch(0.25_0.08_155_/_0.25)]"
         aria-label="Navigimi kryesor"
       >
         <NavLink

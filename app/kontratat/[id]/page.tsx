@@ -93,7 +93,9 @@ export default async function ContractDashboardPage({
           <p className="text-muted-foreground mt-1 text-sm">{contract.contract_number}</p>
         )}
         {contract.notes && (
-          <p className="text-muted-foreground mt-2 text-sm border-l-2 pl-2">{contract.notes}</p>
+          <p className="text-muted-foreground mt-2 border-l-4 border-primary pl-3 text-sm">
+            {contract.notes}
+          </p>
         )}
       </div>
 
@@ -109,9 +111,13 @@ export default async function ContractDashboardPage({
         <CardContent className="space-y-4">
           <Progress value={progressPct} className="h-3" />
           <div className="flex flex-wrap gap-2">
-            <span className="bg-secondary text-secondary-foreground inline-flex items-center rounded-full px-3 py-1 text-sm font-medium">
+            <span className="inline-flex items-center rounded-full border-2 border-[color:var(--brand-dark-green)] bg-secondary px-3 py-1 text-sm font-semibold text-[color:var(--brand-dark-green)]">
               Bilanci:{" "}
-              {remaining != null ? formatEur(remaining) : "Kontrata pa total të fiksuar"}
+              {remaining != null ? (
+                <span className="ml-1 tabular-nums text-destructive">{formatEur(remaining)}</span>
+              ) : (
+                <span className="ml-1">Kontrata pa total të fiksuar</span>
+              )}
             </span>
           </div>
         </CardContent>

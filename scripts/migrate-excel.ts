@@ -17,6 +17,7 @@ import * as dotenv from "dotenv";
 import * as XLSX from "xlsx";
 
 import type { Database } from "../lib/database.types";
+import { parseMoneyString } from "../lib/money";
 
 dotenv.config({ path: path.resolve(process.cwd(), ".env.local") });
 
@@ -56,8 +57,9 @@ function toStr(v: unknown): string {
 function toNum(v: unknown): number | null {
   if (v == null || v === "") return null;
   if (typeof v === "number" && Number.isFinite(v)) return v;
-  const s = toStr(v).replace(/\s/g, "").replace(",", ".");
-  const n = Number.parseFloat(s);
+  const s = toStr(v);
+  if (!s) return null;
+  const n = parseMoneyString(s.replace(/\s/g, ""));
   return Number.isFinite(n) ? n : null;
 }
 
@@ -79,9 +81,12 @@ function parseDdMmYyyy(cell: unknown): string | null {
 function parseTotalContract(cell: unknown): { price: number | null; notes: string | null } {
   const raw = toStr(cell);
   if (!raw) return { price: null, notes: null };
-  const match = raw.match(/(\d+(?:[.,]\d+)?)/);
-  const price = match ? toNum(match[1]!.replace(",", ".")) : null;
-  const notes = raw.length > 0 && !/^\d+([.,]\d+)?$/.test(raw.replace(/\s/g, "")) ? raw : null;
+  const leading = raw.match(/^[\d.,\s]+/);
+  const numericPart = leading ? leading[0].replace(/\s/g, "") : "";
+  const n = numericPart ? parseMoneyString(numericPart) : Number.NaN;
+  const price = Number.isFinite(n) ? n : null;
+  const hasExtraText = /[^\d.,\s]/.test(raw);
+  const notes = hasExtraText || (price == null && raw.length > 0) ? raw : null;
   return { price, notes };
 }
 

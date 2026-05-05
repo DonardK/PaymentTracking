@@ -9,6 +9,7 @@ import { toast } from "sonner";
 import { createClient } from "@/lib/supabase/client";
 import { PAYMENT_METHOD_LABELS, PAYMENT_METHODS } from "@/lib/payment-methods";
 import { createInstallmentAction, createPaymentAction } from "@/app/actions/records";
+import { parseMoney } from "@/lib/money";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -28,9 +29,14 @@ type ContractOption = {
   projects: { name: string } | null;
 };
 
+const positiveMoney = z.preprocess(
+  (val) => parseMoney(val as string | number | null | undefined),
+  z.number().positive("Shuma duhet të jetë pozitive"),
+);
+
 const paymentSchema = z.object({
   contractId: z.string().min(1, "Zgjidhni klientin").uuid("Kontrata e pavlefshme"),
-  amount: z.coerce.number().positive("Shuma duhet të jetë pozitive"),
+  amount: positiveMoney,
   paymentMethod: z.enum(PAYMENT_METHODS),
   paymentDate: z.string().optional(),
   notes: z.string().optional(),
@@ -38,7 +44,7 @@ const paymentSchema = z.object({
 
 const installmentSchema = z.object({
   contractId: z.string().min(1, "Zgjidhni klientin").uuid("Kontrata e pavlefshme"),
-  amountExpected: z.coerce.number().positive("Shuma duhet të jetë pozitive"),
+  amountExpected: positiveMoney,
   triggerEvent: z.string().optional(),
   dueDate: z.string().optional(),
   notes: z.string().optional(),
@@ -222,7 +228,7 @@ function PaymentForm({
 
       <div className="space-y-2">
         <Label htmlFor="pay-amount">Shuma (EUR)</Label>
-        <Input id="pay-amount" type="number" step="0.01" {...form.register("amount")} />
+        <Input id="pay-amount" type="text" inputMode="decimal" autoComplete="off" placeholder="p.sh. 12000 ose 12,000" {...form.register("amount")} />
         {form.formState.errors.amount && (
           <p className="text-sm text-destructive">{form.formState.errors.amount.message}</p>
         )}
@@ -348,7 +354,7 @@ function InstallmentForm({
 
       <div className="space-y-2">
         <Label htmlFor="in-amount">Shuma e pritur (EUR)</Label>
-        <Input id="in-amount" type="number" step="0.01" {...form.register("amountExpected")} />
+        <Input id="in-amount" type="text" inputMode="decimal" autoComplete="off" placeholder="p.sh. 12000 ose 12,000" {...form.register("amountExpected")} />
         {form.formState.errors.amountExpected && (
           <p className="text-sm text-destructive">{form.formState.errors.amountExpected.message}</p>
         )}
