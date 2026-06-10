@@ -1,0 +1,258 @@
+{
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\eslint.config.mjs": {
+    "mtime": 1777917555.4662402,
+    "hash": "d80228f4f6325d368a3570ad575e543f"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\middleware.ts": {
+    "mtime": 1781092135.8036397,
+    "hash": "019cae3b18486adf8c5d26a6a9ad616c"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\next-env.d.ts": {
+    "mtime": 1781092222.8150659,
+    "hash": "b698cdd97fe8e3bd16dcd74899ad7cef"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\next.config.ts": {
+    "mtime": 1777917555.469247,
+    "hash": "1f8d15ca0d10be7adaccf62f49eaaa3a"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\postcss.config.mjs": {
+    "mtime": 1777917555.4732459,
+    "hash": "481fac0fdecd70e1821cc30b86030c1a"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\layout.tsx": {
+    "mtime": 1781091699.243917,
+    "hash": "04589be4d1e31a3fc19db317061d8110"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\page.tsx": {
+    "mtime": 1781092137.4608827,
+    "hash": "d8dd72342e8498f0f1586ce49acd19a2"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\actions\\records.ts": {
+    "mtime": 1781091699.2407978,
+    "hash": "d4428a2903d887f3fc186bfc31ae29e0"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\auth\\callback\\route.ts": {
+    "mtime": 1777917555.4502103,
+    "hash": "82d21c89aabc9f231e15ed669c9a0ebd"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\bankat\\page.tsx": {
+    "mtime": 1777917555.4512098,
+    "hash": "2c6d860ceb2cf8f2cd7673e76865da98"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\csv-import\\page.tsx": {
+    "mtime": 1781091699.2407978,
+    "hash": "9badac16eb74a3601f4446b2c2db585c"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\klientet\\page.tsx": {
+    "mtime": 1781091699.2427986,
+    "hash": "b0b9c4412ab7ae4b824331964f74b9d0"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\kontratat\\[id]\\page.tsx": {
+    "mtime": 1781091699.243917,
+    "hash": "11ab53e51b6ad45a08c03e6a9de00418"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\login\\page.tsx": {
+    "mtime": 1781091699.2449226,
+    "hash": "8e10afb59fdbbceffced6f3ee0466ab9"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\pagesat\\page.tsx": {
+    "mtime": 1781091699.246923,
+    "hash": "23249d6f75be5c62a2ff7a962b68501c"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\projektet\\page.tsx": {
+    "mtime": 1781091699.246923,
+    "hash": "fd996ca14041e073b407da2da502d532"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\projektet\\[id]\\page.tsx": {
+    "mtime": 1777917555.4557226,
+    "hash": "2dac7a19d0489c0a81f9813b84a210bf"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\app\\statistika\\page.tsx": {
+    "mtime": 1781091699.248343,
+    "hash": "ae8372108c18c56c54a365d1911c525c"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\add-record-forms.tsx": {
+    "mtime": 1781091699.2493482,
+    "hash": "a170fef2bd92da0ad40fc2801c98346e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\app-chrome.tsx": {
+    "mtime": 1781091699.250348,
+    "hash": "eab5eee554b1ee7391c808b6daeb87f8"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\client-list-filter.tsx": {
+    "mtime": 1777917555.458734,
+    "hash": "ec71afe070ff482daa16804903ffafc1"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\clients-page-client.tsx": {
+    "mtime": 1781091699.250348,
+    "hash": "82ec43dbf85160a0d145cf9e82113f27"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\csv-import-client.tsx": {
+    "mtime": 1781091699.2513483,
+    "hash": "d471429cd31b82b73148c1af4f64defb"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\installment-row-actions.tsx": {
+    "mtime": 1777917555.458734,
+    "hash": "a903a56c58c78ae611ebaeb4569df8b2"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\logout-button.tsx": {
+    "mtime": 1777917555.459733,
+    "hash": "6175c52d0579ea13d225aa407cd087fc"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\pagesat-client.tsx": {
+    "mtime": 1781091699.2513483,
+    "hash": "07a62d6ea0e99d80b8fff05e35013bc3"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\pie-chart.tsx": {
+    "mtime": 1781091699.2523482,
+    "hash": "b9f74807299e2d35ed798b681c6f77f5"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\projektet-client.tsx": {
+    "mtime": 1781091699.253348,
+    "hash": "dda4e31c506d323a6e97dbfde335420d"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\theme-provider.tsx": {
+    "mtime": 1777917555.459733,
+    "hash": "d40602cbe8089f2667bfe84460c11507"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\button.tsx": {
+    "mtime": 1777917555.4607346,
+    "hash": "fa7dc9bec92a2ea0344e2a5c4738514f"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\card.tsx": {
+    "mtime": 1777917555.4607346,
+    "hash": "ee74a83be6bb8fc3473cb6cceffe8813"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\dialog.tsx": {
+    "mtime": 1777917555.4607346,
+    "hash": "89fd7888d5bbc59f2eae651ffc05fc70"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\field.tsx": {
+    "mtime": 1777917555.461734,
+    "hash": "2dae64581cff7d3a4d138cab216af010"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\input.tsx": {
+    "mtime": 1777917555.461734,
+    "hash": "da33823853390b57ac04230a67657585"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\label.tsx": {
+    "mtime": 1777917555.462734,
+    "hash": "ed79a93777c1e0f0337c6b3943290998"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\progress.tsx": {
+    "mtime": 1777917555.462734,
+    "hash": "09578d0909eb84ccabc70186aeed1b5b"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\select.tsx": {
+    "mtime": 1777917555.463736,
+    "hash": "fc7d964889fe17cca9fc412266dba5d1"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\separator.tsx": {
+    "mtime": 1777917555.463736,
+    "hash": "bb51ace4279e49d0a4628fafa6ea10b9"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\sheet.tsx": {
+    "mtime": 1777917555.4647555,
+    "hash": "dc77250eabf1036cb4f1666c7e02ce51"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\skeleton.tsx": {
+    "mtime": 1777917555.4647555,
+    "hash": "58a45c5aceb0b4cb1c16d06758ea16d6"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\sonner.tsx": {
+    "mtime": 1777917555.4647555,
+    "hash": "7005ed2984ab498ef51f3ed910e1abf2"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\components\\ui\\tabs.tsx": {
+    "mtime": 1777917555.465734,
+    "hash": "aa67dc7b086fe22106b124f2c5a7fd3b"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\database.types.ts": {
+    "mtime": 1777917555.4672458,
+    "hash": "9678e2f017e3f2e476e2694d27cf4680"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\money.ts": {
+    "mtime": 1781091699.253348,
+    "hash": "32555c9c4951c21425647c9f41e06617"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\payment-methods.ts": {
+    "mtime": 1777917555.4672458,
+    "hash": "3037059c701448876ec89a5be4de000f"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\utils.ts": {
+    "mtime": 1777917555.469247,
+    "hash": "1d8011eb18769078bf77502b220daa5e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\supabase\\client.ts": {
+    "mtime": 1777917555.4682474,
+    "hash": "83a47c25da2b47c3811747220710adba"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\lib\\supabase\\server.ts": {
+    "mtime": 1777917555.4682474,
+    "hash": "10e22420dcd4a653fdb804401b818505"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\sw.js": {
+    "mtime": 1781092222.2416587,
+    "hash": "8f4d7f42010e835bba832c7b31d1b60e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\workbox-f1770938.js": {
+    "mtime": 1781092222.2416587,
+    "hash": "80e63d1bc987fbb9f079f9d6a8c9a60e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\scripts\\migrate-excel.ts": {
+    "mtime": 1781091699.2596662,
+    "hash": "f4f0ff5fa914a995a35e2c61b98f0f58"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\supabase\\migrations\\20250504000000_init.sql": {
+    "mtime": 1781091699.260671,
+    "hash": "fbd8688164379bdb5578fca5a48f1f01"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\supabase\\migrations\\20260210120000_remove_banesat_projects.sql": {
+    "mtime": 1781091699.2617297,
+    "hash": "c0de01a4c7ba7b67be33218c74b89492"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\AGENTS.md": {
+    "mtime": 1777917555.4472082,
+    "hash": "9346a4897ff955555ddedb7bebf77adb"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\graphify-out\\converted\\Arketimet Prizren_b902a888.md": {
+    "mtime": 1781092242.7911851,
+    "hash": "2abe4ab6131cf7717ee7bd18b0ffcf0a"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\CLAUDE.md": {
+    "mtime": 1777917555.4482086,
+    "hash": "771faa62feb60b7de901a397aebb29b0"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\README.md": {
+    "mtime": 1781091699.2397969,
+    "hash": "d7f91c8a1b6fe83478661bdf92e88b3a"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\file.svg": {
+    "mtime": 1777917555.4732459,
+    "hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\globe.svg": {
+    "mtime": 1777917555.4747517,
+    "hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\next.svg": {
+    "mtime": 1777917555.4757576,
+    "hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\vercel.svg": {
+    "mtime": 1777917555.4767654,
+    "hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\window.svg": {
+    "mtime": 1777917555.4767654,
+    "hash": "a2760511c65806022ad20adf74370ff3"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\icons\\icon-192.png": {
+    "mtime": 1781091699.2563488,
+    "hash": "3d5efa154e2e6ba6c306b15f5091d1ef"
+  },
+  "C:\\Users\\donar\\Documents\\DesktopFolder\\CursorPrograms\\PaymentTracking\\public\\icons\\icon-512.png": {
+    "mtime": 1781091699.2573495,
+    "hash": "1cc0915154ba78f597a1ccc271241daa"
+  }
+}
